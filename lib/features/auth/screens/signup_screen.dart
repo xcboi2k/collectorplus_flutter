@@ -1,3 +1,4 @@
+import 'package:collectorplus_flutter/shared/widgets/custom_loader.dart';
 import 'package:flutter/material.dart';
 
 import 'package:collectorplus_flutter/core/theme/app_colors.dart';
@@ -204,13 +205,7 @@ class _SignUpScreenState extends State<SignUpScreen> {
               ),
             ),
           ),
-
-          // LOADER
-          if (isLoading)
-            Container(
-              color: Colors.black26,
-              child: const Center(child: CircularProgressIndicator()),
-            ),
+          const CustomLoader(),
         ],
       ),
     );

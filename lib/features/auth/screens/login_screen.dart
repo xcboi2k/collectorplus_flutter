@@ -1,3 +1,4 @@
+import 'package:collectorplus_flutter/shared/widgets/custom_loader.dart';
 import 'package:flutter/material.dart';
 
 import 'package:collectorplus_flutter/core/theme/app_colors.dart';
@@ -187,7 +188,6 @@ class _LoginScreenState extends State<LoginScreen> {
                     ),
                   ),
                 ),
-
                 const Padding(
                   padding: EdgeInsets.only(bottom: 8),
                   child: Text('v1.0.0', style: TextStyle(fontSize: 12)),
@@ -195,12 +195,7 @@ class _LoginScreenState extends State<LoginScreen> {
               ],
             ),
           ),
-
-          if (isLoading)
-            Container(
-              color: Colors.black26,
-              child: const Center(child: CircularProgressIndicator()),
-            ),
+          const CustomLoader(),
         ],
       ),
     );
